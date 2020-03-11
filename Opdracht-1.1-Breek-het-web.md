@@ -18,7 +18,7 @@ behalve dat de toggle tussen de section met visibility hidden en visible is geda
 
 * De website kan bediend worden met emoties en gezicht daarom is de website accessible voor iedereen die emoties kan tonen. Je hebt geen muis ervoor nodig. 
 
-Via Internet Explorer zonder muis, de toetsen en sneltoetsen
+### Via Internet Explorer zonder muis, de toetsen en sneltoetsen
 
 * Alt + home  sneltoets: Ga direct naar de ingestelde startpagina
 * Pijl omhoog/omlaag toets:  Langzaam scrollen door de geopende website
