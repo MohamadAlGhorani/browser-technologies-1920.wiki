@@ -50,13 +50,13 @@ Maar wat kan je dan doen als je geen localStorage wil gebruiken.
 
 - Make sure that whatever cookie library your web framework uses is setting the httpOnly cookie flag. This flag makes it impossible for a browser to read any cookies, which is required in order to safely use server-side sessions with cookies.
 
-Make sure that your cookie library also sets the SameSite=strict cookie flag (to prevent CSRF attacks), as well as the secure=true flag (to ensure cookies can only be set over an encrypted connection).
+- Make sure that your cookie library also sets the SameSite=strict cookie flag (to prevent CSRF attacks), as well as the secure=true flag (to ensure cookies can only be set over an encrypted connection).
 
-Each time a user makes a request to your site, use their session ID (extracted from the cookie they send to you) to retrieve their account details from either a database or a cache (depending on how large your website is)
+- Each time a user makes a request to your site, use their session ID (extracted from the cookie they send to you) to retrieve their account details from either a database or a cache (depending on how large your website is)
 
-Once you have the user's account info pulled up and verified, feel free to pull any associated sensitive data along with it
+- Once you have the user's account info pulled up and verified, feel free to pull any associated sensitive data along with it
 
-This pattern is simple, straightforward, and most importantly: secure. And yes, you can most definitely scale up a large website using this pattern.
+- This pattern is simple, straightforward, and most importantly: secure. And yes, you can most definitely scale up a large website using this pattern.
 
 [Artikel over localStorage en waarom moeten developers stoppen met localStorage gebruiken](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
 
