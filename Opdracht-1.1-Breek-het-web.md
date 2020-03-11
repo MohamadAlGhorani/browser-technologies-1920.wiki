@@ -6,9 +6,15 @@
 
 2- Gebruik a tag (link) voor links.
 
-3- Maak gebruik van tab-index attribute.
+3- Maak gebruik van tabindex attribute.
 
-3- Als je een single web app hebt zorg dan dat je de section die toggled op display none en block zet en niet op opacity of visibility. want als je gaat tappen dan kun je nog steeds door de elements heen kan navigeren die niet op display none staan.
+- A negative value (usually tabindex="-1") means that the element is not reachable via sequential keyboard navigation, but could be focused with Javascript or visually. It's mostly useful to create accessible widgets with JavaScript. You can observe the Tabindex Accessibility example below to clear confusion.
+A negative value is useful when you have off-screen content that appears on a specific event. The user won't be able to focus any element with a negative tabindex using the keyboard, but a script can do so by calling the focus() method.
+
+- tabindex="0" means that the element should be focusable in sequential keyboard navigation, but its order is defined by the document's source order.
+A positive value means the element should be focusable in sequential keyboard navigation, with its order defined by the value of the number. That is, tabindex="4" is focused before tabindex="5", but after tabindex="3". If multiple elements share the same positive tabindex value, their order relative to each other follows their position in the document source. The maximum value for tabindex is 32767. If not specified, it takes the default value 0.
+
+4- Als je een single web app hebt zorg dan dat je de section die toggled op display none en block zet en niet op opacity of visibility. want als je gaat tappen dan kun je nog steeds door de elements heen kan navigeren die niet op display none staan.
 
 ## Ik heb mijn project 1 onderzocht en getest. 
 
