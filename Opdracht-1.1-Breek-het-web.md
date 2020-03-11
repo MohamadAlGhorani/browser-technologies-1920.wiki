@@ -42,6 +42,10 @@ link naar de [project](https://github.com/MohamadAlGhorani/project-1-1920).
 Om je localStorage in Chrome uit te zetten moet je dan naar advanced settings => site settings => Cookies and site data => Allow sites to save and read cookie data (recommended) uitzetten.
 
 zo kan je interneten met je localStorage uitgezet zodat je kan testen of de web-site het nog doet zonder localStorage. 
+### Waarom geen localStorage
+* LocalStorage is niet veilig.
+* je kan alleen 5MB in de localStorage neerzetten.
+* je kan alleen tekst in de localStorage neerzetten en dat is useless.
 
 Het beste is dat je geen localStorage gebruikt. of altijd een fallback functie die de data weer ophaalt als de localStorage het niet doet.
 Maar wat kan je dan doen als je geen localStorage wil gebruiken.
