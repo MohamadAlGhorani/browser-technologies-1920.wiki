@@ -47,7 +47,7 @@ Het beste is dat je geen localStorage gebruikt. of altijd een fallback functie d
 
 je kunt het doen als 
 ```js
-If(localStorage.getItem("iets")){
+If(localStorage)){
 logica
 }
 else{
