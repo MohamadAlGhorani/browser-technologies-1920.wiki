@@ -39,7 +39,7 @@ link naar de [project](https://github.com/MohamadAlGhorani/project-1-1920).
 
 # LocalStorage doet het niet
 
-Om je localStorage in Chrome uit te zetten moet je dan naar advanced settings => site settings => Cookies and site data en dan Allow sites to save and read cookie data (recommended) uitzetten.
+Om je localStorage in Chrome uit te zetten moet je dan naar advanced settings => site settings => Cookies and site data => Allow sites to save and read cookie data (recommended) uitzetten.
 
 zo kan je interneten met je localStorage uitgezet zodat je kan testen of de web-site het nog doet zonder localStorage. 
 
@@ -55,3 +55,4 @@ logica
 }
 ```
 [Artikel over localStorage en waarom moeten developers stoppen met localStorage gebruiken](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
+
