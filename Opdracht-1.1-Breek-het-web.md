@@ -16,6 +16,8 @@
 De web-site werkt prima met de toetsenbord en je kunt nog steeds de web-site bedienen zonder muis of trackpad.
 behalve dat de toggle tussen de section met visibility hidden en visible is gedaan en dat moet omgeschreven naar display none en block zodat je alleen kan tappen op de elementen die zichtbaar zijn.
 
+* De website kan bediend worden met emoties en gezicht daarom is de website accessible voor iedereen die emoties kan tonen. en je hebt geen muis ervoor nodig. 
+
 link naar de [project](https://github.com/MohamadAlGhorani/project-1-1920). 
 
 # LocalStorage doet het niet
