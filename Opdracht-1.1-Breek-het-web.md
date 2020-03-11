@@ -44,15 +44,19 @@ Om je localStorage in Chrome uit te zetten moet je dan naar advanced settings =>
 zo kan je interneten met je localStorage uitgezet zodat je kan testen of de web-site het nog doet zonder localStorage. 
 
 Het beste is dat je geen localStorage gebruikt. of altijd een fallback functie die de data weer ophaalt als de localStorage het niet doet.
+Maar wat kan je dan doen als je geen localStorage wil gebruiken.
 
-je kunt het doen als 
-```js
-If(localStorage)){
-logica
-}
-else{
-logica
-}
-```
+- Wanneer de gebruiker inlogt op je site kan je een session aanmaken voor de gebruiker en kan je dan in cryptographically signed cookie data opslaan. 
+
+- Make sure that whatever cookie library your web framework uses is setting the httpOnly cookie flag. This flag makes it impossible for a browser to read any cookies, which is required in order to safely use server-side sessions with cookies.
+
+Make sure that your cookie library also sets the SameSite=strict cookie flag (to prevent CSRF attacks), as well as the secure=true flag (to ensure cookies can only be set over an encrypted connection).
+
+Each time a user makes a request to your site, use their session ID (extracted from the cookie they send to you) to retrieve their account details from either a database or a cache (depending on how large your website is)
+
+Once you have the user's account info pulled up and verified, feel free to pull any associated sensitive data along with it
+
+This pattern is simple, straightforward, and most importantly: secure. And yes, you can most definitely scale up a large website using this pattern.
+
 [Artikel over localStorage en waarom moeten developers stoppen met localStorage gebruiken](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
 
