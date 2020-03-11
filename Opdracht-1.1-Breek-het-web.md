@@ -18,6 +18,23 @@ behalve dat de toggle tussen de section met visibility hidden en visible is geda
 
 * De website kan bediend worden met emoties en gezicht daarom is de website accessible voor iedereen die emoties kan tonen. Je hebt geen muis ervoor nodig. 
 
+Via Internet Explorer zonder muis, de toetsen en sneltoetsen
+
+* Alt + home  sneltoets: Ga direct naar de ingestelde startpagina
+* Pijl omhoog/omlaag toets:  Langzaam scrollen door de geopende website
+* Ctrl N  sneltoets: Open een nieuwe Internet Explorer pagina
+* Escape toets: Geeft de adresbalk vrij om een nieuwe url in te voeren
+* F5 toets: Ververst de huidige pagina
+* F11 toets: Wisselen tussen het volledige scherm en het normale scherm
+* Ctrl P sneltoets: Druk de internetpagina af met de printer
+* Tab toets: Blader door alle hyperlinks op de pagina, druk op 'enter' om een hyperlink te openen
+* Page up/down toets: Snel omhoog of omlaag scrollen
+* Backspace toets: Ga terug naar de vorige pagina
+* Ctrl + B sneltoets: Bewerk de lijst met favorieten
+* Ctrl F  sneltoets: Zoeken op de pagina
+* Ctrl W sneltoets: Sluit de huidige internetpagina
+* Ctrl P sneltoets: Druk de internetpagina af met de printer
+
 link naar de [project](https://github.com/MohamadAlGhorani/project-1-1920). 
 
 # LocalStorage doet het niet
