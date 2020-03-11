@@ -43,7 +43,7 @@ Om je localStorage in Chrome uit te zetten moet je dan naar advanced settings =>
 
 zo kan je interneten met je localStorage uitgezet zodat je kan testen of de web-site het nog doet zonder localStorage. 
 
-Het beste fix is dat je geen localStorage te gebruiken en dat is best practice. of altijd een fallback functie die de data weer ophaalt als de localStorage het niet doet.
+Het beste is dat je geen localStorage gebruikt. of altijd een fallback functie die de data weer ophaalt als de localStorage het niet doet.
 
 je kunt het doen als 
 ```js
@@ -54,3 +54,4 @@ else{
 logica
 }
 ```
+[Artikel over localStorage en waarom moeten developers stoppen met localStorage gebruiken](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
