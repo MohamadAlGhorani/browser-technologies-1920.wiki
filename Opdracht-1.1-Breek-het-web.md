@@ -4,7 +4,7 @@
 
 1- Schrijf semantisch HTML.
 
-2- Gebruik <a> tag voor links.
+2- Gebruik a tag (link) voor links.
 
 3- Maak gebruik van tab-index attribute.
 
