@@ -38,3 +38,19 @@ behalve dat de toggle tussen de section met visibility hidden en visible is geda
 link naar de [project](https://github.com/MohamadAlGhorani/project-1-1920). 
 
 # LocalStorage doet het niet
+
+Om je localStorage in Chrome uit te zetten moet je dan naar advanced settings => site settings => Cookies and site data en dan Allow sites to save and read cookie data (recommended) uitzetten.
+
+zo kan je interneten met je localStorage uitgezet zodat je kan testen of de web-site het nog doet zonder localStorage. 
+
+Het beste fix is dat je geen localStorage te gebruiken en dat is best practice. of altijd een fallback functie die de data weer ophaalt als de localStorage het niet doet.
+
+je kunt het doen als 
+```js
+If(localStorage.getItem("iets")){
+logica
+}
+else{
+logica
+}
+```
