@@ -3,8 +3,11 @@
 ## Waar moet je opletten als je je website wil laten doen met de toetsenbord.
 
 1- Schrijf semantisch HTML.
+
 2- Gebruik <a> tag voor links.
+
 3- Maak gebruik van tab-index attribute.
+
 3- Als je een single web app hebt zorg dan dat je de section die toggled op display none en block zet en niet op opacity of visibility. want als je gaat tappen dan kun je nog steeds door de elements heen kan navigeren die niet op display none staan.
 
 ## Ik heb mijn project 1 onderzocht en getest. 
