@@ -23,5 +23,14 @@ Daar werkt javascript niet maar css werkt wel behalve background-image.
 2- Chrome: ```Mozilla/5.0 (Linux; Android 4.4.4; revolution Build/KTU84Q)AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.112 Chrome 33.0.0.0 Mobile Safari/537.35``` 
 Daar werkt mijn web-site prima op.
 
+## Screenreader ChromeVox:
+Er zijn een paar issues tijden het ervaring van mijn website met screen reader:
+1- Screen reader gaat niet naar de labels van de inputs omdat de input op ```display: none``` staan
+- Oplossing hiervoor ```opacity: 0``` gebruiken inplaats van ```display: none```.
+
+2 - screen reader leest niet de details pagina omdat hij de hele overzicht pagina eerst moet helemaal lezen want de overzicht pagina staat op ```opacity: 0```
+- Oplossing hiervoor is het gebruiken van ```display: none ``` en ```display: block```
+
+
 
 
