@@ -31,6 +31,8 @@ Er zijn een paar issues tijden het ervaring van mijn website met screen reader:
 2 - screen reader leest niet de details pagina omdat hij de hele overzicht pagina eerst moet helemaal lezen want de overzicht pagina staat op ```opacity: 0```
 - Oplossing hiervoor is het gebruiken van ```display: none ``` en ```display: block```
 
+## Test op 8 features
+
 
 
 
