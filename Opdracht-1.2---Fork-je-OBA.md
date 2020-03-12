@@ -38,7 +38,8 @@ Ik heb de afbeeldingen uitgezet en de website doet het prima de layout is prima.
 Ik heb alleen in mijn footer twee links naar sociale media daarin zet een image en die worden niet getoond de oplossing hiervoor ook tekst te gebruiken en niet alleen images of background-image of svg.
 
 2- Custom fonts uitzetten
-
+ik heb uBlock origin chrome extension gebruikt om te testen.
+Mijn website werkt prima omdat ik google fonts gebruik. 
 
 3- Kleur uitzetten & kleurblindheid instellen
 Het gaat helemaal prima met kleuren ik heb alle mogelijkheden van kleur blind gebruikt en het is prima.
