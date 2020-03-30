@@ -5,7 +5,7 @@ Het oplossing van de core functionaliteit staat in mijn readme uitgelegd.
  
 Waarom Progressive Enhancement en wat is het eigenlijk.
 Het is dat je als designer of developer gaat focussen op het content van de website "content first" en je gaat sterven om deze content voor alle gebruiker beschikbaar te maken, zodat iedereen iets met je content kan doen. Daarna kan je bedenken hoe je het mooi en fancy kan bouwen voor de gebruiker met mooi en fancy apparaten.
-Het nut hiervan dat je zoveel mogelijk users bereikt omdat je je website overal werkt zelfs alleen met html dus kan op elke mogelijke browser werken. 
+Het nut hiervan is dat je zoveel mogelijk users bereikt omdat je je website overal werkt zelfs alleen met html dus kan op elke mogelijke browser werken. 
 
 Je kunt Progressive Enhancement toepassen in de web door een paar stappen te volgen:
 - je moet weten wat is je core functionaliteit is in je website.
