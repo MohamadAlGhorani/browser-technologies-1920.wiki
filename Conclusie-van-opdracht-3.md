@@ -5,18 +5,17 @@ Het oplossing van de core functionaliteit staat in mijn readme uitgelegd.
  
 Waarom Progressive Enhancement en wat is het eigenlijk.
 Het is dat je als designer of developer gaat focussen op het content van de website "content first" en je gaat sterven om deze content voor alle gebruiker beschikbaar te maken, zodat iedereen iets met je content kan doen. Daarna kan je bedenken hoe je het mooi en fancy kan bouwen voor de gebruiker met mooi en fancy apparaten.
-Het nut hiervan is dat je zoveel mogelijk users bereikt omdat je je website overal werkt zelfs alleen met html dus kan op elke mogelijke browser werken. 
+Het nut hiervan is dat je zoveel mogelijk users bereikt omdat je website overal werkt zelfs alleen met html dus kan op elke mogelijke browser werken. 
 
 Je kunt Progressive Enhancement toepassen in de web door een paar stappen te volgen:
-- je moet weten wat is je core functionaliteit is in je website.
+- je moet weten wat je core functionaliteit is in je website.
 - kijk goed naar de gebruiker en weet waarom hij/zij naar je website komt.
-- probeer de eerste twee stappen bereikbaar maken voor elke gebruiker dus met semantische html als het mogelijk is.
+- probeer de eerste twee stappen bereikbaar te maken voor elke gebruiker dus met semantische html als het mogelijk is.
 - Daarna voeg een laagje css zodat het usable wordt
-- Uiteindelijk kan je het javascript laagje toevoegen om het fancy te maken voor de mensen die dat aankan.
-Student kan uitleggen wat Feature detection is.
+- Uiteindelijk kan je het javascript laagje toevoegen om het fancy te maken voor de mensen die dat aankunnen.
 
 ## Feature detection
-Je kunt Feature detection gebruiken om te detecteren of de browser of het apparaat iets ondersteund is in dat browser en je kunt het op twee plekken doen. In javascript en in Css in Java script kan je gebruik maken van 
+Je kunt Feature detection gebruiken om te detecteren of de browser of het apparaat iets ondersteunt en je kunt het op twee plekken doen. In javascript en in Css in Javascript kan je gebruik maken van 
 ```js 
 if(){}else{}
 ``` 
